@@ -1,0 +1,14 @@
+C:\My Project\simple-csapp\bin\Debug\net9.0\simple-csapp.exe
+C:\My Project\simple-csapp\bin\Debug\net9.0\simple-csapp.deps.json
+C:\My Project\simple-csapp\bin\Debug\net9.0\simple-csapp.runtimeconfig.json
+C:\My Project\simple-csapp\bin\Debug\net9.0\simple-csapp.dll
+C:\My Project\simple-csapp\bin\Debug\net9.0\simple-csapp.pdb
+C:\My Project\simple-csapp\obj\Debug\net9.0\simple-csapp.GeneratedMSBuildEditorConfig.editorconfig
+C:\My Project\simple-csapp\obj\Debug\net9.0\simple-csapp.AssemblyInfoInputs.cache
+C:\My Project\simple-csapp\obj\Debug\net9.0\simple-csapp.AssemblyInfo.cs
+C:\My Project\simple-csapp\obj\Debug\net9.0\simple-csapp.csproj.CoreCompileInputs.cache
+C:\My Project\simple-csapp\obj\Debug\net9.0\simple-csapp.dll
+C:\My Project\simple-csapp\obj\Debug\net9.0\refint\simple-csapp.dll
+C:\My Project\simple-csapp\obj\Debug\net9.0\simple-csapp.pdb
+C:\My Project\simple-csapp\obj\Debug\net9.0\simple-csapp.genruntimeconfig.cache
+C:\My Project\simple-csapp\obj\Debug\net9.0\ref\simple-csapp.dll
